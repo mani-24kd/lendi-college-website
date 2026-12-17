@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lendi CSE Department</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f1f5f9;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #12345a;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #087e8b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            width: 85%;
+            margin: auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #12345a;
+            border-bottom: 2px solid #087e8b;
+            padding-bottom: 8px;
+        }
+
+        img {
+            width: 350px;
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        caption {
+            font-size: 20px;
+            font-weight: bold;
+            padding: 12px;
+        }
+
+        th, td {
+            border: 1px solid #555;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #087e8b;
+            color: white;
+        }
+
+        form {
+            max-width: 600px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        button {
+            background-color: #087e8b;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+
+        button:hover {
+            background-color: #12345a;
+        }
+
+        footer {
+            background-color: #12345a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer a {
+            color: #ffdf70;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Lendi Institute of Engineering and Technology</h1>
+        <h2 style="color:white; border:none;">
+            Department of Computer Science and Systems Engineering
+        </h2>
+        <p>Welcome to the CSE Department</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>About Our Department</h2>
+
+            <p>
+                The <b>Computer Science and Systems Engineering</b>
+                department provides quality technical education.
+                Students learn <i>programming, software development
+                and emerging technologies</i>.
+            </p>
+
+            <p>
+                Our department provides
+                <u>excellent learning opportunities</u>
+                for students.
+            </p>
+
+            <p>
+                <mark>Welcome to our CSE Department!</mark>
+            </p>
+
+            <p>
+                Formula: H<sub>2</sub>O
+                and Mathematics: X<sup>2</sup> + Y<sup>2</sup>
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1562774053-701939374585?w=800"
+                alt="College academic building">
+
+            <p>
+                Visit our college website:
+                <a href="https://www.lendi.org/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Lendi College
+                </a>
+            </p>
+        </section>
+
+        <!-- COURSES SECTION -->
+        <section id="courses">
+            <h2>Courses Offered</h2>
+
+            <h3>Our Programs - Ordered List</h3>
+
+            <ol>
+                <li>Computer Science and Engineering</li>
+                <li>Computer Science and Systems Engineering</li>
+                <li>Information Technology</li>
+                <li>Electronics and Communication Engineering</li>
+            </ol>
+
+            <h3>Subjects - Unordered List</h3>
+
+            <ul>
+                <li>Programming Languages
+                    <ul>
+                        <li>C Programming</li>
+                        <li>Java Programming</li>
+                        <li>Python Programming</li>
+                    </ul>
+                </li>
+
+                <li>Database Management</li>
+                <li>Web Technologies</li>
+                <li>Data Structures</li>
+            </ul>
+
+            <h3>Department Description List</h3>
+
+            <dl>
+                <dt><b>CSE</b></dt>
+                <dd>Computer Science and Engineering</dd>
+
+                <dt><b>CSSE</b></dt>
+                <dd>Computer Science and Systems Engineering</dd>
+
+                <dt><b>IT</b></dt>
+                <dd>Information Technology</dd>
+            </dl>
+        </section>
+
+        <!-- TIMETABLE SECTION -->
+        <section id="timetable">
+            <h2>Class Timetable</h2>
+
+            <table>
+                <caption>CSE Weekly Timetable</caption>
+
+                <tr>
+                    <th>Day</th>
+                    <th>9:00 - 10:00</th>
+                    <th>10:00 - 11:00</th>
+                    <th>11:00 - 12:00</th>
+                    <th>12:00 - 1:00</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>Java</td>
+                    <td>DBMS</td>
+                    <td rowspan="2">Project Work</td>
+                    <td>Maths</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Python</td>
+                    <td>Web Technology</td>
+                    <td>DAA</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Java</td>
+                    <td>DBMS</td>
+                    <td colspan="2">Seminar and Library</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>DAA</td>
+                    <td>Python</td>
+                    <td>Java</td>
+                    <td>Sports</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>DBMS</td>
+                    <td>Maths</td>
+                    <td>Web Technology</td>
+                    <td>Lab</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+            <h2>Student Contact Form</h2>
+
+            <form action="#" method="get">
+
+                <label for="name">Student Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required>
+
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <label>Gender:</label><br>
+
+                <input type="radio" name="gender" value="Male">
+                Male
+
+                <input type="radio" name="gender" value="Female">
+                Female
+
+                <br><br>
+
+                <label for="course">Select Course:</label>
+
+                <select id="course" name="course" required>
+                    <option value="">Select a course</option>
+                    <option value="CSE">CSE</option>
+                    <option value="CSSE">CSSE</option>
+                    <option value="IT">IT</option>
+                </select>
+
+                <label>
+                    <input type="checkbox" name="interest"
+                           value="Programming">
+                    Interested in Programming
+                </label>
+
+                <br><br>
+
+                <label for="message">Your Message:</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Enter your message"
+                    required></textarea>
+
+                <button type="submit">Send</button>
+                <button type="reset">Clear</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Lendi Institute of Engineering and Technology</p>
+        <p>Department of Computer Science and Systems Engineering</p>
+
+        <a href="https://validator.w3.org/"
+           target="_blank"
+           rel="noopener noreferrer">
+            Validate HTML at W3C
+        </a>
+    </footer>
+
+</body>
+</html>
